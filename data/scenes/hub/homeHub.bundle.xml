@@ -119,86 +119,81 @@
 				<question>Maybe later.</question>
 			</exchange>
 		</conversation>
-		
-	    <statement event="myth" link="help_myth">The winds whisper of your potential, mortal. Do you seek the power of the gods?</statement>
-		<statement id="help_myth" link="response_myth">Prove yourself in the trials, and you may ascend to immortality!</statement>
+
+		<statement event="myth" link="help_myth">I'm sorry, my fans and I are very busy.</statement>
+		<statement id="help_myth" link="response_myth">If you want to get pumped like me, head to Mythology Island.</statement>
 		<conversation id="response_myth">
 			<exchange>
-				<question triggerEventArgs="load_island_myth_mainStreet" triggerEvent="triggerEvent">I accept the challenge!</question>
+				<question triggerEventArgs="load_island_myth_mainStreet" triggerEvent="triggerEvent">I will!</question>
 			</exchange>
 			<exchange>
-				<question>I need more time.</question>
+				<question>Some other time.</question>
 			</exchange>
 		</conversation>
-	
-	    <statement event="arab1" link="help_arab">The thieves have taken everything! Our goods, our gold—gone!</statement>
-		<statement id="help_arab" link="response_arab">Will you help bring justice to our town?</statement>
-		<conversation id="response_arab">
+		
+		<statement event="arab1" link="help_arab1">They stole everything! Everything but the camel!</statement>
+		<statement id="help_arab1" link="response_arab1">The 40 thieves! Will you track them down?</statement>
+		<conversation id="response_arab1">
 			<exchange>
-				<question triggerEventArgs="load_island_arab1_bazaar" triggerEvent="triggerEvent">I’ll stop them!</question>
+				<question triggerEventArgs="load_island_arab1_bazaar" triggerEvent="triggerEvent">Of course!</question>
 			</exchange>
 			<exchange>
 				<question>Maybe later.</question>
 			</exchange>
 		</conversation>
-	
-	    <statement event="con1" link="help_con">Welcome to PoptropiCon! Need help finding your way around?</statement>
-		<statement id="help_con" link="response_con">I can guide you to the main events or help you with your costume.</statement>
-		<conversation id="response_con">
+
+		<statement event="con1" link="help_con1">We're headed to the greatest con of cons!</statement>
+		<statement id="help_con1" link="response_con1">Poptropicon! Wanna come?</statement>
+		<conversation id="response_con1">
 			<exchange>
-				<question triggerEventArgs="load_island_con1_center" triggerEvent="triggerEvent">Yes, please!</question>
+				<question triggerEventArgs="load_island_con1_center" triggerEvent="triggerEvent">Let's go!</question>
 			</exchange>
 			<exchange>
-				<question>Maybe later.</question>
-			</exchange>
-		</conversation>
-	
-	    <statement event="survival1" link="survival_intro">Ah, you must be freezing! Lucky for you, I found you just in time.</statement>
-		<statement id="survival_intro" link="survival_hunt">Rest up, my dear guest. Tomorrow, we hunt.</statement>
-		<statement id="survival_hunt" link="survival_offer">You’ll be part of the grandest sport there is! The thrill of the chase, the glory of the hunt.</statement>
-		<statement id="survival_offer" link="response_survival">I insist you stay.</statement>
-		<conversation id="response_survival">
-			<exchange>
-				<question triggerEventArgs="load_island_survival1_crashLanding" triggerEvent="triggerEvent">What kind of hunt?</question>
-			</exchange>
-			<exchange>
-				<question>Actually, I should be going.</question>
+				<question>Later.</question>
 			</exchange>
 		</conversation>
-	
-	    <statement event="prison" link="prison_intro">We've got a problem. A thief is on the loose, and they look just like you!</statement>
-		<statement id="prison_intro" link="prison_description">Well, almost like you. The crook wears boots.</statement>
-		<statement id="prison_description" link="response_prison">Help me track them down before they strike again!</statement>
+		
+		<statement event="survival1" link="help_survival1">There's an island where only the strongest can survive the wilds.</statement>
+		<statement id="help_survival1" link="response_survival1">I couldn't handle it, can you?</statement>
+		<conversation id="response_survival1">
+			<exchange>
+				<question triggerEventArgs="load_island_survival1_crashLanding" triggerEvent="triggerEvent">Of course!</question>
+			</exchange>
+			<exchange>
+				<question>Not now.</question>
+			</exchange>
+		</conversation>
+		
+		<statement event="prison" link="help_prison">Hey Adventurer! I'm looking for somebody your height.</statement>
+		<statement id="help_prison" link="response_prison">Wears boots. Seen them?</statement>
 		<conversation id="response_prison">
 			<exchange>
-				<question triggerEventArgs="load_island_prison_mainStreet" triggerEvent="triggerEvent">I'm on it!</question>
+				<question triggerEventArgs="load_island_prison_mainStreet" triggerEvent="triggerEvent">I could look!</question>
 			</exchange>
 			<exchange>
-				<question>Uh... sounds risky.</question>
+				<question>Nope, I'll let ya know.</question>
 			</exchange>
 		</conversation>
-	
-	    <statement event="timmy" link="timmy_intro">Ah, a fellow detective! Welcome to the world of Timmy Failure, the greatest detective ever!</statement>
-		<statement id="timmy_intro" link="timmy_case">I need your help to solve the case of the missing pants!</statement>
-		<statement id="timmy_case" link="response_timmy">Are you ready to assist me in this grand adventure?</statement>
+		
+		<statement event="timmy" link="help_timmy">Hey, I'm Timmy and this is Total.</statement>
+		<statement id="help_timmy" link="response_timmy">We've got a caper, you in?</statement>
 		<conversation id="response_timmy">
 			<exchange>
-				<question triggerEventArgs="load_island_timmy_mainStreet" triggerEvent="triggerEvent">Absolutely! Let's crack this case wide open!</question>
+				<question triggerEventArgs="load_island_timmy_mainStreet" triggerEvent="triggerEvent">I'm in!</question>
 			</exchange>
 			<exchange>
-				<question>I'm not sure about this...</question>
+				<question>Nope, I don't trust bears.</question>
 			</exchange>
 		</conversation>
-	
-	    <statement event="time" link="time_intro">Welcome! You've arrived just in time. My time machine is in disarray, and I need your help to fix it!</statement>
-		<statement id="time_intro" link="time_explain">You see, something went wrong, and the timeline has been disrupted. We need to restore the missing people and objects to the right time periods!</statement>
-		<statement id="time_explain" link="response_time">Are you ready to help me fix the timeline and save history?</statement>
+		
+		<statement event="time" link="help_time">Help! There's something...</statement>
+		<statement id="help_time" link="response_time">Wrong...with...time</statement>
 		<conversation id="response_time">
 			<exchange>
-				<question triggerEventArgs="load_island_time_mainStreet" triggerEvent="triggerEvent">Yes, let's set things right!</question>
+				<question triggerEventArgs="load_island_time_mainStreet" triggerEvent="triggerEvent">I'll help!</question>
 			</exchange>
 			<exchange>
-				<question>I'm not sure. This sounds complicated.</question>
+				<question>Some other...time.</question>
 			</exchange>
 		</conversation>
 		
@@ -310,25 +305,65 @@
 	<npc event="myth" id="npcDriver" variant="human">
         <skin>
             <gender>male</gender>
-            <skinColor>0xDFECFD</skinColor>
-            <hairColor>0x175EA4</hairColor>
+            <skinColor>0xE6BC7D</skinColor>
+            <hairColor>0x443828</hairColor>
             <eyes>eyes</eyes>
-            <mouth>sponsorec2</mouth>
-            <marks>aeolus</marks>
+            <mouth>hercules</mouth>
+            <marks>hercules</marks>
             <facial>empty</facial>
-            <hair>aeolus</hair>
-            <shirt>aeolus</shirt>
-            <pants>aeolus</pants>
+            <hair>hercules</hair>
+            <shirt>bare</shirt>
+            <pants>1</pants>
             <pack>empty</pack>
             <item>empty</item>
-            <overshirt>empty</overshirt>
-            <overpants>aeolus</overpants>
-            <eyeState>open</eyeState>
+            <overshirt>hercules</overshirt>
+            <overpants>hercules</overpants>
+            <eyeState>squint</eyeState>
         </skin>
 		<scale>.5</scale>
 		<direction>left</direction>
 		<position>
 			<x>3170</x> <!-- from left edge of ad unit -->
+			<y>832</y> <!-- add 5 pixels to custom Y value -->
+		</position>
+		<faceSpeaker>false</faceSpeaker>
+	</npc>
+	<npc event="myth" id="girl" type="dummy">
+        <skin>
+            <gender>female</gender>
+            <skinColor>0xFFD3BA</skinColor>
+            <hairColor>0xFFE97F</hairColor>
+            <eyes>eyes</eyes>
+            <mouth>ppopgirlle</mouth>
+            <marks>astroprincess</marks>
+            <hair>sears2</hair>
+            <shirt>10</shirt>
+            <pants>ad_legendsofoz_dorothy</pants>
+            <eyeState>casual</eyeState>
+        </skin>
+		<direction>right</direction>
+		<position>
+			<x>3040</x> <!-- from left edge of ad unit -->
+			<y>832</y> <!-- add 5 pixels to custom Y value -->
+		</position>
+		<faceSpeaker>false</faceSpeaker>
+	</npc>
+	<npc event="myth" id="boy" type="dummy">
+        <skin>
+            <gender>male</gender>
+            <skinColor>0x743D2B</skinColor>
+            <hairColor>0x000000</hairColor>
+            <eyes>eyes</eyes>
+            <mouth>6</mouth>
+            <hair>6</hair>
+            <shirt>ad_dxd7d_bashful</shirt>
+            <pants>limited_dwight</pants>
+			<overpants>shadycop</overpants>
+            <eyeState>casual</eyeState>
+        </skin>
+		<direction>right</direction>
+		<position>
+			<x>2970</x> <!-- from left edge of ad unit -->
 			<y>832</y> <!-- add 5 pixels to custom Y value -->
 		</position>
 		<faceSpeaker>false</faceSpeaker>
@@ -383,21 +418,70 @@
 		</position>
 		<faceSpeaker>false</faceSpeaker>
 	</npc>
+	<npc event="con1" id="scifiFan" type="dummy">
+        <skin>
+			<gender>male</gender>
+			<skinColor>0x7c5d3e</skinColor>
+			<hairColor>0x999999</hairColor>
+			<mouth>sponsor_JE</mouth>
+			<marks>poptropicon_scifi</marks>
+			<facial>poptropicon_scifi</facial>
+			<hair>hippie</hair>
+			<shirt>poptropicon_scifi</shirt>
+			<pants>6</pants>
+			<pack>poptropicon_scifi</pack>
+			<item>poptropicon_scifi</item>
+			<overshirt>poptropicon_scifi</overshirt>
+			<overpants>wwworker</overpants>
+			<eyeState>squint</eyeState>
+        </skin>
+		<direction>left</direction>
+		<position>
+			<x>3170</x> <!-- from left edge of ad unit -->
+			<y>832</y> <!-- add 5 pixels to custom Y value -->
+		</position>
+		<faceSpeaker>false</faceSpeaker>
+	</npc>
+	<npc event="con1" id="npcDriver" variant="human">
+        <skin>
+            <gender>female</gender>
+            <skinColor>0xffe9e6</skinColor>
+            <hairColor>0xf05a28</hairColor>
+            <eyes>eyes</eyes>
+            <mouth>9</mouth>
+            <marks>poptropicon_fantasy</marks>
+            <facial>empty</facial>
+            <hair>poptropicon_fantasy</hair>
+            <shirt>poptropicon_fantasy</shirt>
+            <pants>poptropicon_fantasy</pants>
+            <pack>viking3</pack>
+            <item>empty</item>
+            <overshirt>poptropicon_fantasy</overshirt>
+            <overpants>poptropicon_fantasy</overpants>
+            <eyeState>squint</eyeState>
+        </skin>
+		<direction>left</direction>
+		<position>
+			<x>3170</x> <!-- from left edge of ad unit -->
+			<y>832</y> <!-- add 5 pixels to custom Y value -->
+		</position>
+		<faceSpeaker>false</faceSpeaker>
+	</npc>
 	<npc event="survival1" id="npcDriver" variant="human">
         <skin>
             <gender>male</gender>
-            <skinColor>0xCEA384</skinColor>
-            <hairColor>0x999999</hairColor>
+            <skinColor>0xFADFCC</skinColor>
+            <hairColor>0x644926</hairColor>
             <eyes>eyes</eyes>
-            <mouth>15</mouth>
-            <marks>survival_vanburen</marks>
-            <facial>survival_vanburen</facial>
-            <hair>survival_vanburen</hair>
-            <shirt>egyptarch</shirt>
-            <pants>astromanure</pants>
+            <mouth>2</mouth>
+            <marks>survival_ghillie</marks>
+            <facial>survival_ghillie</facial>
+            <hair>1</hair>
+            <shirt>survival_ghillie</shirt>
+            <pants>astrogossip1</pants>
             <pack>empty</pack>
             <item>empty</item>
-            <overshirt>survival_vanburen</overshirt>
+            <overshirt>survival_ghillie</overshirt>
             <overpants>empty</overpants>
             <eyeState>squint</eyeState>
         </skin>

@@ -418,31 +418,6 @@
 		</position>
 		<faceSpeaker>false</faceSpeaker>
 	</npc>
-	<npc event="con1" id="npcDriver" variant="human">
-        <skin>
-            <gender>female</gender>
-            <skinColor>0xffe9e6</skinColor>
-            <hairColor>0xf05a28</hairColor>
-            <eyes>eyes</eyes>
-            <mouth>9</mouth>
-            <marks>poptropicon_fantasy</marks>
-            <facial>empty</facial>
-            <hair>poptropicon_fantasy</hair>
-            <shirt>poptropicon_fantasy</shirt>
-            <pants>poptropicon_fantasy</pants>
-            <pack>viking3</pack>
-            <item>empty</item>
-            <overshirt>poptropicon_fantasy</overshirt>
-            <overpants>poptropicon_fantasy</overpants>
-            <eyeState>squint</eyeState>
-        </skin>
-		<direction>left</direction>
-		<position>
-			<x>3170</x> <!-- from left edge of ad unit -->
-			<y>832</y> <!-- add 5 pixels to custom Y value -->
-		</position>
-		<faceSpeaker>false</faceSpeaker>
-	</npc>
 	<npc event="con1" id="sciFi" type="dummy">
         <skin>
 			<gender>male</gender>

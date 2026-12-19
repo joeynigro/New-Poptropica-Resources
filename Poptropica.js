@@ -38494,7 +38494,7 @@ $jscomp.polyfill("String.prototype.endsWith", function (ab) {
                 this.facialGirl = "curator funglasses1 pinkglasses triton".split(" ");
                 this.facialBoy = ["mk_disgruntled_programmer","mk_writer","z_survivalist"];
                 this.mouthBoth = "1 6 14 15 distressedmom fm7 huntergiveup magician mthprisoner pnerd prisoner4 skimask sponsorcwmb1 sponsorpinopino wkcharlie".split(" ");
-                this.mouthGirl = "18 19 451 astroprincess astroqueen gfiona ppopgirlle pshedevil sponsor_mh sponsortinkerbell4 srcj witch".split(" ");
+                this.mouthGirl = "18 19 astroqueen p_wafflegirl ppopgirlle ppromqueen1 sponsorpinofairy stor_zaggymoon witch".split(" ");
                 this.mouthBoy = [];
                 this.marksBoth = ["empty","empty","empty","empty","freckles","freckles"];
                 this.marksGirl = "astroprincess bangs1 bangs2 bangs3 bangs4 beautymark".split(" ");
